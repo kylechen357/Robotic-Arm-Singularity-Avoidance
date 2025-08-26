@@ -1,0 +1,34 @@
+# UR10 Singularity-Aware Path Planning System Requirements
+# ===========================================================
+
+# Core scientific computing
+numpy>=1.20.0
+scipy>=1.7.0
+
+# PyBullet physics simulation
+pybullet>=3.2.0
+
+# Reinforcement Learning - PyTorch
+torch>=1.12.0
+torchvision>=0.13.0
+torchaudio>=0.12.0
+
+# RL Environment interface
+gymnasium>=0.26.0  # Alternative: gym>=0.21.0
+
+# Optional but recommended for enhanced functionality
+matplotlib>=3.5.0
+scikit-fuzzy>=0.4.2
+
+# RL monitoring and visualization
+tensorboard>=2.8.0
+
+# For data handling and serialization
+# (These are usually included with Python)
+# json (built-in)
+# time (built-in)
+# threading (built-in)
+# warnings (built-in)
+
+# Development and testing (optional)
+pytest>=6.0.0
